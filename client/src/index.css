@@ -1,0 +1,31 @@
+ :root {
+      --primary: #0f172a;
+      --accent: #4f46e5;
+      --accent-light: #eef2ff;
+      --accent-hover: #4338ca;
+      --bg: #f8fafc;
+      --card-bg: #ffffff;
+      --text-muted: #64748b;
+      --success: #10b981;
+      --warning: #f59e0b;
+      --radius: 16px;
+      --shadow-sm: 0 4px 12px rgba(0,0,0,0.05);
+      --shadow-md: 0 12px 28px rgba(0,0,0,0.1);
+      --transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--bg);
+      color: var(--primary);
+      overflow-x: hidden;
+      
+    }
+  
+    a{
+      text-decoration: none;
+    }
+    .dropdown-toggle::after {
+    display: none !important;
+}
